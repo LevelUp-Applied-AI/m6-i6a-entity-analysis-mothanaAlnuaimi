@@ -1,0 +1,21 @@
+entity_text,entity_label,count
+2030,DATE,25
+2023,DATE,21
+Jordan,GPE,16
+annually,DATE,15
+annual,DATE,10
+2050,DATE,10
+the Middle East,LOC,9
+50%,PERCENT,8
+2024,DATE,8
+2022,DATE,7
+40%,PERCENT,7
+Amman,GPE,7
+India,GPE,7
+first,ORDINAL,6
+Mediterranean,LOC,6
+Saudi Arabia,GPE,6
+Jordan,PERSON,5
+March 2024,DATE,5
+Kenya,GPE,5
+South Asia,LOC,5
