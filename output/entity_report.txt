@@ -1,0 +1,43 @@
+Named Entity Recognition Analysis Report
+=============================================
+
+1. Entity Counts by Type
+------------------------------
+DATE: 256
+ORG: 184
+GPE: 165
+CARDINAL: 138
+PERCENT: 103
+LOC: 93
+QUANTITY: 92
+MONEY: 63
+PERSON: 36
+NORP: 21
+ORDINAL: 9
+FAC: 9
+EVENT: 8
+TIME: 8
+WORK_OF_ART: 6
+PRODUCT: 6
+LAW: 5
+
+2. Top 5 Most Frequent Entities
+------------------------------
+2030 (DATE) - 25 times
+2023 (DATE) - 21 times
+Jordan (GPE) - 16 times
+annually (DATE) - 15 times
+annual (DATE) - 10 times
+
+3. Top 3 Co-occurring Entity Pairs
+------------------------------
+Jordan + annually - appeared together 7 times
+2023 + 2030 - appeared together 5 times
+2030 + Jordan - appeared together 5 times
+
+4. Brief Summary
+------------------------------
+The corpus contains 1202 recognized entities in total.
+The most common entity type is DATE, with 256 occurrences.
+The most frequent entity overall is '2030'.
+These results help identify the main people, organizations, locations, and other important entities discussed in the corpus.

@@ -1,0 +1,364 @@
+normalized_date,entity_text,entity_label,count
+1920,Earth,LOC,1
+1920,The Sahara Desert,LOC,1
+1950,AMOC,ORG,1
+1950,East Coast,LOC,1
+1950,Northern Europe,LOC,1
+1950,US,GPE,1
+1950,the Atlantic Meridional Overturning Circulation,ORG,1
+1950,the Max Planck Institute for Meteorology,ORG,1
+1950,the North Atlantic,LOC,1
+1960,Earth,LOC,1
+1960,Jordan,GPE,1
+1960,The Dead Sea,LOC,1
+1960,the Eastern Mediterranean,LOC,1
+1960,the Jordan River,LOC,1
+1960,the Middle East,LOC,1
+1960,the West Bank,GPE,1
+1961,South Asia,LOC,1
+1961,Sub-Saharan Africa,ORG,1
+1961,The IPCC Working Group II,ORG,1
+1970,Caribbean,LOC,1
+1970,Marine,ORG,1
+1970,The Global Biodiversity Framework Monitor,ORG,1
+1970,The Intergovernmental Panel on Climate Change Special Report,ORG,1
+1970,The Mediterranean Sea,LOC,1
+1972,Bangladesh,GPE,1
+1972,Denmark,GPE,1
+1972,Kalundborg Symbiosis,ORG,1
+1972,Red Cross,ORG,1
+1990,GLOF,ORG,1
+1990,Hindu,NORP,1
+1990,India,GPE,1
+1990,Sikkim,GPE,1
+1990,The Dead Sea's,LOC,1
+1990,the Dead Sea,LOC,1
+1990,the Helmholtz Centre for Environmental Research,ORG,1
+1990,the University of Jordan,ORG,1
+2000,Geophysical Research Letters,ORG,1
+2000,Himalayan,NORP,1
+2000,Mediterranean,LOC,1
+2000,Scandinavia,LOC,1
+2000,Southern Europe,LOC,1
+2000,the African Union's Climate Research Centre,ORG,1
+2000,the University of Leeds,ORG,1
+2006,Qinghai,GPE,1
+2006,the Tibetan Plateau,LOC,1
+2007,African,NORP,1
+2007,Djibouti,GPE,1
+2007,Sahara,LOC,1
+2007,Senegal,GPE,1
+2007,UNEP,ORG,1
+2007,the One Planet Summit,ORG,1
+2009,Southeast Asian,NORP,1
+2009,The Coral Triangle Initiative,ORG,1
+2009,marine habitat,ORG,1
+2012,Antarctic,LOC,1
+2012,Nature Climate Change,ORG,1
+2012,West Antarctic Ice Sheet,LOC,1
+2012,the Alfred Wegener Institute,ORG,1
+2013,Amman,GPE,1
+2013,Aqaba,GPE,1
+2013,Disi,NORP,1
+2013,Disi Water Conveyance Project,ORG,1
+2013,Jordan,GPE,1
+2015,the European Space Agency's,ORG,1
+2015,the Jordan Valley,LOC,1
+2017,Azraq,ORG,1
+2017,IKEA Foundation,ORG,1
+2017,Jordan,GPE,1
+2017,Syrian,NORP,1
+2017,UNHCR,ORG,1
+2019,Europe,LOC,1
+2019,India,GPE,1
+2019,Netherlands,GPE,1
+2019,Pakistan,GPE,1
+2019,River,LOC,1
+2019,South,LOC,1
+2019,Southeast Asia,LOC,1
+2019,The Asian Development Bank,ORG,1
+2019,"the Rhine, Meuse",ORG,1
+2019-01,UNEP,ORG,1
+2020,Kenya,GPE,2
+2020,Somalia,GPE,2
+2020,East Africa,GPE,1
+2020,Ethiopia,GPE,1
+2020,FAO,ORG,1
+2020,Glasgow,GPE,1
+2020,The Global Commission on Adaptation,ORG,1
+2020,the World Bank,ORG,1
+2021,Amman,GPE,1
+2022,FAO,ORG,2
+2022,Alaska,GPE,1
+2022,IMF,ORG,1
+2022,Jordan,GPE,1
+2022,National Climate Change Policy,ORG,1
+2022,OECD,ORG,1
+2022,Siberia,LOC,1
+2022,State of Food and Agriculture 2023,ORG,1
+2022,The Ministry of Environment,ORG,1
+2022,UNDP,ORG,1
+2022,the European Union,ORG,1
+2022,the National Academy of Sciences,ORG,1
+2022-09,Karakoram,LOC,1
+2022-09,Pakistan,GPE,1
+2022-09,The World Health Organization,ORG,1
+2023,North Africa,GPE,4
+2023,UNEP,ORG,3
+2023,Amman,GPE,2
+2023,China,GPE,2
+2023,Jordan,GPE,2
+2023,Mediterranean,LOC,2
+2023,Southern Europe,LOC,2
+2023,The Middle East,LOC,2
+2023,Turkey,GPE,2
+2023,the Middle East,LOC,2
+2023,the United States,GPE,2
+2023,Adaptation Gap Report,ORG,1
+2023,Africa,LOC,1
+2023,Algeria,GPE,1
+2023,Alps,LOC,1
+2023,Arizona,GPE,1
+2023,Australia,GPE,1
+2023,Bolivia,GPE,1
+2023,Brazil,GPE,1
+2023,Burkina Faso,GPE,1
+2023,Chad,GPE,1
+2023,Costa Rica,GPE,1
+2023,Costa Rica's,GPE,1
+2023,ETH Zurich,ORG,1
+2023,El Nino,GPE,1
+2023,Emissions Gap Report,ORG,1
+2023,European,NORP,1
+2023,German,NORP,1
+2023,Goddard Institute for Space Studies,ORG,1
+2023,Greece,GPE,1
+2023,Hawaii,GPE,1
+2023,India,GPE,1
+2023,KfW,ORG,1
+2023,Kiribati,GPE,1
+2023,Lahaina,GPE,1
+2023,Lebanon,GPE,1
+2023,Levant,GPE,1
+2023,Libya,GPE,1
+2023,Medina al-Munawwarah,GPE,1
+2023,Ministry of Water and Irrigation,ORG,1
+2023,NASA,ORG,1
+2023,NOAA,ORG,1
+2023,National Decarbonization Plan,ORG,1
+2023,Pacific Island,LOC,1
+2023,Phoenix,GPE,1
+2023,Poland,GPE,1
+2023,Saudi Arabia's,GPE,1
+2023,Sicily,GPE,1
+2023,Spain,GPE,1
+2023,Swiss,NORP,1
+2023,The European Investment Bank,ORG,1
+2023,The European Union,ORG,1
+2023,The International Renewable Energy Agency,ORG,1
+2023,The Jordanian Department of Meteorology,ORG,1
+2023,The Ministry of Health,ORG,1
+2023,The United Nations Environment Programme,ORG,1
+2023,The World Food Programme,ORG,1
+2023,The World Glacier Monitoring Service,ORG,1
+2023,The World Meteorological Organization,ORG,1
+2023,The World Resources Institute,ORG,1
+2023,The World Weather Attribution,ORG,1
+2023,Tunisia,GPE,1
+2023,Tuvalu,GPE,1
+2023,Tuvalu,ORG,1
+2023,UNHCR,ORG,1
+2023,USAID,ORG,1
+2023,WHO,ORG,1
+2023,WMO,ORG,1
+2023,the Climate Policy Initiative,ORG,1
+2023,the Democratic Republic of Congo,GPE,1
+2023,the European Union,ORG,1
+2023,the Internal Displacement Monitoring Centre,ORG,1
+2023,the Marshall Islands',GPE,1
+2023,the National Water Strategy,ORG,1
+2023,the North Sea,LOC,1
+2023,the Northern Hemisphere,LOC,1
+2023,the Paris Agreement,EVENT,1
+2023,the World Bank,ORG,1
+2023-03,COP,ORG,1
+2023-03,IPCC,ORG,1
+2023-03,Sixth Assessment Report,EVENT,1
+2023-07,The International Maritime Organization,ORG,1
+2023-08,Amazon,ORG,1
+2023-08,Brazil,GPE,1
+2023-08,Germany,GPE,1
+2023-08,IBAMA,ORG,1
+2023-08,Ministry of Environment and Climate Change,ORG,1
+2023-08,Norway,GPE,1
+2023-08,the Amazon Fund,ORG,1
+2023-09,Antarctic,ORG,1
+2023-09,Antarctic sea,LOC,1
+2023-09,Antarctica,LOC,1
+2023-09,Arctic,LOC,1
+2023-09,Arctic sea,LOC,1
+2023-09,Boulder,GPE,1
+2023-09,Colorado,GPE,1
+2023-09,Copernicus,ORG,1
+2023-09,Copernicus Climate Change Service,ORG,1
+2023-09,Derna,GPE,1
+2023-09,El Nino,GPE,1
+2023-09,Libya,GPE,1
+2023-09,NASA,ORG,1
+2023-09,NOAA,ORG,1
+2023-09,New York,GPE,1
+2023-09,Saharan,GPE,1
+2023-09,Science,GPE,1
+2023-09,Storm Daniel,ORG,1
+2023-09,The European Space Agency's,ORG,1
+2023-09,the Atlantic Meridional Overturning Circulation,ORG,1
+2023-09,the Climate Ambition Summit,ORG,1
+2023-09,the Greenland Ice Sheet,ORG,1
+2023-09,the Montreal Protocol,ORG,1
+2023-09,the National Snow and Ice Data Center,ORG,1
+2023-09,the Paris Agreement,EVENT,1
+2023-09,the Potsdam Institute for Climate Impact Research,ORG,1
+2023-09,the United Nations General Assembly,ORG,1
+2023-09,the West Antarctic Ice Sheet,LOC,1
+2023-10,Acapulco,GPE,1
+2023-10,Africa,LOC,1
+2023-10,Bangladesh,GPE,1
+2023-10,Carbon Border Adjustment Mechanism,ORG,1
+2023-10,EU,ORG,1
+2023-10,Hurricane Otis,EVENT,1
+2023-10,Jordan,GPE,1
+2023-10,Mexico,GPE,1
+2023-10,Songdo,GPE,1
+2023-10,South Korea,GPE,1
+2023-10,The European Union's,ORG,1
+2023-10,The Green Climate Fund,ORG,1
+2023-10,the African Group of Negotiators,ORG,1
+2023-10,the Congo Basin,LOC,1
+2023-10,the Eastern Pacific,LOC,1
+2023-11,California,GPE,1
+2023-11,China,GPE,1
+2023-11,Sunnylands,GPE,1
+2023-11,US,GPE,1
+2023-11,the Paris Agreement,EVENT,1
+2023-12,Asia,LOC,1
+2023-12,Hindu,NORP,1
+2023-12,Jordanian,NORP,1
+2023-12,the Central Bank of Jordan,ORG,1
+2023-12,the International Year of Glaciers,EVENT,1
+2023-12,the Renewable Energy and Energy Efficiency Law,ORG,1
+2023-12,the United Nations,ORG,1
+2024,India,GPE,2
+2024,Masdar City,GPE,2
+2024,Abu Dhabi's,ORG,1
+2024,Amman,GPE,1
+2024,Baghdad,GPE,1
+2024,CCS,GPE,1
+2024,Dead Sea,LOC,1
+2024,El Nino,ORG,1
+2024,Global Risks Report,ORG,1
+2024,Gorgon,ORG,1
+2024,Israel,GPE,1
+2024,Jordan,GPE,1
+2024,National Solar Mission,ORG,1
+2024,Rajasthan,GPE,1
+2024,Riyadh,GPE,1
+2024,South Asia,LOC,1
+2024,The Bhadla Solar Park,ORG,1
+2024,The Global Heat Health Information Network,ORG,1
+2024,The World Economic Forum's,ORG,1
+2024,Western Australia,LOC,1
+2024,World Bank,ORG,1
+2024,the Global CCS Institute,ORG,1
+2024,the International Renewable Energy Agency,ORG,1
+2024,the Middle East,LOC,1
+2024,the Northern Hemisphere,LOC,1
+2024,the Palestinian Authority,ORG,1
+2024,the Red Sea,LOC,1
+2024-01,Mafraq,GPE,2
+2024-01,GRACE,ORG,1
+2024-01,GRACE-FO,ORG,1
+2024-01,Science,GPE,1
+2024-01,The Kingdom of Jordan,GPE,1
+2024-01,the European Bank for Reconstruction and Development,ORG,1
+2024-01,the Greenland Ice Sheet,ORG,1
+2024-02,Antarctic ice,LOC,1
+2024-02,Antarctic sea,LOC,1
+2024-02,Arctic,LOC,1
+2024-02,Nature Communications,ORG,1
+2024-02,The British Antarctic Survey,ORG,1
+2024-03,the European Space Agency,ORG,1
+2024-03,the International Court of Justice,ORG,1
+2024-03,the Jordan Valley,LOC,1
+2024-05,Hawaii,GPE,1
+2024-05,NOAA,ORG,1
+2024-06,South Asia,LOC,1
+2024-06,Sub-Saharan Africa,ORG,1
+2024-06,The World Bank,ORG,1
+2024-06,UNFCCC,ORG,1
+2024-06,World Bank,ORG,1
+2024-06,the Bonn Climate Change Conference,ORG,1
+2024-06,the Paris Agreement,EVENT,1
+2025,Israel,GPE,2
+2025,FAO,ORG,1
+2025,Indonesia,GPE,1
+2025,Singapore,GPE,1
+2025,The Tuas Nexus,ORG,1
+2025,the Asian Development Bank,ORG,1
+2026,FAO,ORG,1
+2026,the Jordan Valley,LOC,1
+2026,the Jordanian Ministry of Agriculture,ORG,1
+2030,Morocco,GPE,3
+2030,the Middle East,LOC,3
+2030,Kenya,GPE,2
+2030,South Asia,LOC,2
+2030,Africa,LOC,1
+2030,Dubai,GPE,1
+2030,Europe,LOC,1
+2030,Glasgow,GPE,1
+2030,Green Initiative,GPE,1
+2030,IPCC,ORG,1
+2030,India,GPE,1
+2030,Jordan,GPE,1
+2030,Middle East Green Initiative,LOC,1
+2030,Nationally Determined Contribution,ORG,1
+2030,Noor-Ouarzazate,ORG,1
+2030,Olkaria,GPE,1
+2030,Qatar,GPE,1
+2030,Sahara,LOC,1
+2030,Saudi,NORP,1
+2030,Saudi Arabia,GPE,1
+2030,Saudi Arabia's,GPE,1
+2030,Sudair,ORG,1
+2030,The African Development Bank's,ORG,1
+2030,The International Labour Organization,ORG,1
+2030,The Lancet Countdown on Health and Climate Change,ORG,1
+2030,The Lancet Planetary Health,ORG,1
+2030,The United Arab Emirates,GPE,1
+2030,The United Nations Industrial Development Organization,ORG,1
+2030,The World Health Organization,ORG,1
+2030,UAE,GPE,1
+2030,Vision 2030,ORG,1
+2030,Working Group III,ORG,1
+2030,rural health clinics,ORG,1
+2030,the African Union,ORG,1
+2030,the Japan International Cooperation Agency,ORG,1
+2050,Mediterranean,LOC,2
+2050,Saudi Arabia,GPE,2
+2050,Asia,LOC,1
+2050,Europe,LOC,1
+2050,Greece,GPE,1
+2050,IEA,ORG,1
+2050,Italy,GPE,1
+2050,Jordan,GPE,1
+2050,Jordanian,NORP,1
+2050,NEOM,ORG,1
+2050,Neom,GPE,1
+2050,Net Zero,ORG,1
+2050,Spain,GPE,1
+2050,The International Energy Agency's,ORG,1
+2050,The Middle East's,LOC,1
+2050,The Red Sea's,LOC,1
+2050,the Hydrogen Council,ORG,1
+2063,Africa,LOC,1
+2063,African,NORP,1
+2063,The African Union's Agenda,ORG,1
